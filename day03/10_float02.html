@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 
+        p-box : 500px * 500px 
+        자식 박스 3개를 3등분 해서 넣기
+    -->
+        <style>
+            .p-box{
+                width: 500px;
+                height: 500px;
+                border: 1px solid black;
+                border-collapse: collapse;
+            }
+            .box{
+                /* calc(식) : 연산자 앋뒤로 띄어쓰기를 해야 정확하게 계산됨 */
+                /* width : calc(100% / 3) */
+                float:  left;
+                width: 33.33%;
+                height: 100%;
+                background-color: black;
+            }
+            .b1{
+                background-color: aqua;
+            }
+            .b2{
+                background-color: white;
+            }
+            .b3{
+                background-color: blanchedalmond;
+                
+            }
+        </style>
+</body>
+ <div class="p-box">
+    <div class="box b1"></div>
+    <div class="box b2"></div>
+    <div class="box b3"></div>
+ </div>
+</html>

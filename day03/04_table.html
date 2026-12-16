@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- 
+    padding 안쪽 여백은  -->
+    <style>
+        table{
+            width: 70%;
+            /* border: 1px solid black; */
+           /* 중복되는 선 합치기 */
+           border-collapse: collapse;
+        }
+        table th, td{
+            /* border: 1px solid black; */
+          
+            text-align: center;
+            /* /* text-align: end; */
+            padding: 10px;
+            font-size: 20px; 
+            
+        }
+        /* 모든 선을 없애고 => 가로 선만 긋기 (색변경) */
+        table tr{
+            border-bottom: 1px solid black;
+        }
+        table>thead>tr{
+            border-top: 2px solid black;
+            border-bottom: 2px solid black;
+        }
+        tfoot>tr{
+            border-bottom: 2px solid black;
+            font-weight : "800";
+        }
+        table>caption{
+            font-size: 30px;
+        }
+        table>tbody tr:hover{
+            background-color: bisque;
+        }
+        /* 짝수 라인만 배경식 */
+        table>tbody>tr:nth-child(2n){
+            background-color: bisque;
+        }
+    </style>
+</head>
+<body>
+    <!-- 
+        table : 표를 만들 때 사용  (표 전체 박스)
+        tr : 행 (한 행을 의미)
+        th/td : 열 (한 칸을 의미)
+        th : 헤어 열 (가운데정렬, 굵은글씨)
+        3*4 테이블 생성
+        tr => 3개
+        td => 12개
+
+        모양은 css 지정 크기, 색, 선, 두께, 정렬 전부
+
+        caption : 표제목
+        html5 => 시멘틱 태그 개념 생성
+
+        div => 네모박스 90%   id 로 구분
+        의미를 지정하여 tag 생성 => 시멘틱 태그
+
+        thead / tbody / tfoot  => tbody 자동으로 잡힘
+        - 병합 : colspan  : 열병합(가로) / rowspan : 행병합(세로)
+    -->
+    
+    <!-- <table border="1">
+        <tr>
+            <th>번호</th>
+            <th>이름</th>
+            <th>점수</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>홍길동</td>
+            <td>78</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>김영이</td>
+            <td>96</td>
+        </tr>
+    </table> -->
+
+    <!-- 시멘틱 웹 형태 -->
+    <table  >
+        <thead>
+            <tr>
+                <th>번호</th>
+                <th>이름</th>
+                <th>점수</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>hong</td>
+                <td>89</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>kim</td>
+                <td>15</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>lee</td>
+                <td>96</td>
+            </tr>
+        </tbody>
+        <tfoot >
+            <tr>
+                <td colspan="2" >합계</td>
+                
+                <td>200</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

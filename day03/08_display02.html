@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul{
+            list-style: none;
+            padding: 0;
+        }
+        ul>li{
+            font-size: 20px;
+            margin: 10px;
+            display: inline;
+            position: relative;
+        }
+        ul>li::after{
+            content: " / ";
+            /* / 위치 이동을 시켜줘야 함. position 속성을 이용 */
+            position: absolute;
+            /* left: 50px; */
+            right: -15px;
+        }
+        ul>li:last-child::after{
+            content: "";
+        }
+
+        ul>li:not(:last-child)::after{
+            /* 마지막 요소는 빼고 after 닫기 */
+            content: "";
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li>아우터</li>
+        <li>상의</li>
+        <li>하의</li>
+        <li>악세서리</li>
+        <li>문의</li>
+    </ul>
+</body>
+</html>
