@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- 
+        html 요소 중 내부적으로 여백을 가지고 있는 태그들이 있음.
+        ul / p /h~  a=> 원래 태그가 가지고 있는 기본 속성을 없애주는 역할 cs
+        reset.css
+        욉루 링크를 가져오는 방법
+         - link 태그를 이용하는 방법
+         - css import 하는 방법
+
+         - 단위
+          px : pixel
+          % : 부모기준 %
+          em : 배수 (부모 기준의 배수)
+          rem : root 배수 (문서값 기준 배수)
+          deg : 각도
+          vw : 모니터 기준 너비 (브라우저 기준)
+          vh : 모니터 기준 높이 (브라우저 기준)
+
+    -->
+    <style>
+        /* link를 내부에 import 하는 방법  */
+        /* @import url(reset.css) */
+        body{
+            background-image: url(../image/watercolor-chinese-style-background_52683-96100.avif);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        header{
+            width: 100%;
+            height: 50px;
+            position: fixed;
+            font-size: 13px;
+            
+        }
+        .design{
+            float: left;
+            font-size: 15px;
+            font-weight: 700;
+        }
+        .head{
+            display: flex;
+            float: right;
+            margin-right: 10px;
+            font-weight: 700;
+        }
+        a{
+            margin-right: 10px;
+            text-decoration: none;
+        }
+        p{
+
+            color: white;
+            font-size: 30px;
+            font-weight: 600;
+            text-align: center;
+        }
+        .main{
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%,-50%);
+            text-align: center;
+        }
+        button{
+            width: 100px;
+            height: 30px;
+            border: 1.5px solid black;
+            border-radius: 3px;
+        }
+        button:hover{
+            background-color: lightgoldenrodyellow;
+            transition: 2s;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="design">DESIGN</div>
+        <div class="head">
+            <div class=""><a href="">HOME</a></div>
+            <div class=""><a href="">LOGIN</a></div>
+            <div class=""><a href="">SIGNUP</a></div>
+            <div class=""><a href="">BOARD</a></div>
+            
+        </div>
+    </header>
+    <div class="main">
+    <P>Welcome to Front-End 
+        World</P>
+    <button>Learn More</button></div>
+</body>
+</html>

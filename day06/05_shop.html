@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @font-face {
+            font-family: head-font;
+            src: url(../ttf/BMDOHYEON_ttf.ttf);
+        }
+        body{
+            text-align: center;
+            background-color: aliceblue;
+            min-width: 800px;
+        }
+        .container{          
+            text-align: center;
+            margin: 0;
+        }
+        .header{
+            height: 40px;
+            padding: 10px;
+            font-family: head-font;
+        }
+        .main{
+            float: left;
+        }
+        .head{
+            float: right;
+            list-style-type: none;
+            display: flex;
+            margin-right: 10px;
+        }
+        .h-box{
+            margin-right: 10px;
+            
+        }
+        a{
+            text-decoration: none;
+        }
+        .main-img{
+            background-image: url(../image/mj6JKB.webp);
+            height: 500px;
+            background-position: center;
+            background-size: cover;
+        }
+        .box{
+            width: 30%;
+            height: 400px;
+            /* border: 1px solid black; */
+            margin: 2%;
+            justify-content: space-around;
+            float: left;
+            background-color: white;
+            border-radius: 5px;
+            
+        }
+        .box:hover{
+            text-decoration: underline;
+        }
+        .p-box{
+            width: 700px;
+            height: 1500px;
+            margin: auto;
+            
+        }
+        .img{
+            background-size: cover;
+            background-position: center;
+            width: 100%;
+            height: 50%;
+            border-radius: 5px;
+            
+        }
+        .img:hover{
+            cursor: pointer;
+            transform: scale(1.1, 1.1);
+            transition: 2s;
+        }
+        .img1{background-image: url(../image/5060ti.avif);}
+        .img2{background-image: url(../image/509020th.jpg);}
+        .img3{background-image: url(../image/aorus5080.avif);}
+        .img4{background-image: url(../image/astral5080.avif);}
+        .img5{background-image: url(../image/manli5070ti.avif);}
+        .img6{background-image: url(../image/msi5070.webp);}
+        .img7{background-image: url(../image/pc9070xt.avif);}
+        .img8{background-image: url(../image/pny5070ti.avif);}
+        .img9{background-image: url(../image/steal9070xt.webp);}
+
+        .footer{
+            /* width: 100%; */
+            /* height: 300px; */
+            margin: 0 auto;
+            text-align: center;
+
+        }
+       .icon{
+        /* width: 100%; */
+        /* float: left; */
+        text-align: center;
+        margin-left: 20%;
+       }
+       svg{
+        /* width: 50px;
+        height: 50px; */
+        float: left;
+        margin-left: 10%;
+        
+       }
+       @media screen and (min-width : 100px) {
+        .box{
+            width: 200px;
+            height: 400px;
+        }
+        footer{
+            clear: both;
+        }
+       }
+       p{
+        margin-top: 40px;
+       }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="main"><a href=""> Home</a></div>
+            <div class="head">
+                <div class="h-box"><a href="">content</a></div>
+                <div class="h-box"><a href="">shop</a></div>
+                <div class="h-box"><a href="">cart</a></div>
+                <div class="h-box"><a href="">login</a></div>
+            </div>
+        </div>
+        <div class="main-img"></div>
+        <h2>Product</h2>
+        <div class="p-box">
+        <div class="box box1"><div class="img img1"></div>
+        <b>5060ti</b> 
+        <p>정보란</p> <p>1,170,000원</p></div>
+        <div class="box box2"><div class="img img2"></div>
+        <b>5090 20th</b>
+        <p>정보란</p> <p>15,380,000원</p></div>
+        <div class="box box3"><div class="img img3">
+            <div class="text">세일상품</div>
+        </div>
+        <b>aorus5080</b>
+        <p>정보란</p> <p>3,800,000원</p></div>
+        <div class="box box4"><div class="img img4"></div>
+        <b>astral 5080</b>
+        <p>정보란</p> <p>4,100,000원</p></div>
+        <div class="box box5"><div class="img img5"></div>
+        <b>manli5070ti</b>
+        <p>정보란</p> <p>2,100,000원</p></div>
+        <div class="box box6"><div class="img img6"></div>
+        <b>msi5070</b>
+        <p>정보란</p> <p>1,300,000원</p></div>
+        <div class="box box7"><div class="img img7"></div>
+        <b>pc9070xt</b>
+        <p>정보란</p> <p>1,400,000원</p></div>
+        <div class="box box8"><div class="img img8"></div>
+        <b>pny5070ti</b>
+        <p>정보란</p><p>2,000,000원</p></div>
+        <div class="box box9"><div class="img img9"></div>
+        <b>steal9070xt</b>
+        <p>정보란</p><p>1,450,000원</p></div>
+    </div>
+    </div>
+    <footer>
+        
+        <div class="icon1">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+</svg>
+        </div>
+        <div class="icon2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-google" viewBox="0 0 16 16">
+  <path d="M15.545 6.558a9.4 9.4 0 0 1 .139 1.626c0 2.434-.87 4.492-2.384 5.885h.002C11.978 15.292 10.158 16 8 16A8 8 0 1 1 8 0a7.7 7.7 0 0 1 5.352 2.082l-2.284 2.284A4.35 4.35 0 0 0 8 3.166c-2.087 0-3.86 1.408-4.492 3.304a4.8 4.8 0 0 0 0 3.063h.003c.635 1.893 2.405 3.301 4.492 3.301 1.078 0 2.004-.276 2.722-.764h-.003a3.7 3.7 0 0 0 1.599-2.431H8v-3.08z"/>
+</svg>
+        </div>
+        <div class="icon3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-openai" viewBox="0 0 16 16">
+  <path d="M14.949 6.547a3.94 3.94 0 0 0-.348-3.273 4.11 4.11 0 0 0-4.4-1.934A4.1 4.1 0 0 0 8.423.2 4.15 4.15 0 0 0 6.305.086a4.1 4.1 0 0 0-1.891.948 4.04 4.04 0 0 0-1.158 1.753 4.1 4.1 0 0 0-1.563.679A4 4 0 0 0 .554 4.72a3.99 3.99 0 0 0 .502 4.731 3.94 3.94 0 0 0 .346 3.274 4.11 4.11 0 0 0 4.402 1.933c.382.425.852.764 1.377.995.526.231 1.095.35 1.67.346 1.78.002 3.358-1.132 3.901-2.804a4.1 4.1 0 0 0 1.563-.68 4 4 0 0 0 1.14-1.253 3.99 3.99 0 0 0-.506-4.716m-6.097 8.406a3.05 3.05 0 0 1-1.945-.694l.096-.054 3.23-1.838a.53.53 0 0 0 .265-.455v-4.49l1.366.778q.02.011.025.035v3.722c-.003 1.653-1.361 2.992-3.037 2.996m-6.53-2.75a2.95 2.95 0 0 1-.36-2.01l.095.057L5.29 12.09a.53.53 0 0 0 .527 0l3.949-2.246v1.555a.05.05 0 0 1-.022.041L6.473 13.3c-1.454.826-3.311.335-4.15-1.098m-.85-6.94A3.02 3.02 0 0 1 3.07 3.949v3.785a.51.51 0 0 0 .262.451l3.93 2.237-1.366.779a.05.05 0 0 1-.048 0L2.585 9.342a2.98 2.98 0 0 1-1.113-4.094zm11.216 2.571L8.747 5.576l1.362-.776a.05.05 0 0 1 .048 0l3.265 1.86a3 3 0 0 1 1.173 1.207 2.96 2.96 0 0 1-.27 3.2 3.05 3.05 0 0 1-1.36.997V8.279a.52.52 0 0 0-.276-.445m1.36-2.015-.097-.057-3.226-1.855a.53.53 0 0 0-.53 0L6.249 6.153V4.598a.04.04 0 0 1 .019-.04L9.533 2.7a3.07 3.07 0 0 1 3.257.139c.474.325.843.778 1.066 1.303.223.526.289 1.103.191 1.664zM5.503 8.575 4.139 7.8a.05.05 0 0 1-.026-.037V4.049c0-.57.166-1.127.476-1.607s.752-.864 1.275-1.105a3.08 3.08 0 0 1 3.234.41l-.096.054-3.23 1.838a.53.53 0 0 0-.265.455zm.742-1.577 1.758-1 1.762 1v2l-1.755 1-1.762-1z"/>
+</svg>
+        </div>
+    </footer>
+</body>
+</html>

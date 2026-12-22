@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @font-face {
+            font-family: PoorStory-Regular;
+            src: url(../ttf/BMHANNAPro.ttf);       
+        }
+        h1{
+            text-align: center;
+        }
+        h2{
+            text-align: center;     
+        }
+        body{
+            background-color: #0cefd3;
+            font-family: PoorStory-Regular;
+        }
+        .box{
+            width: 300px;
+            height: 450px;
+            text-align: center;
+            margin-top: 50px;
+            position: relative;
+            left: 50%;
+            transform: translate(-50%);
+            background-color: white;
+            border-radius: 5px;
+            
+        }
+        .word{
+            margin-top: 30px;
+        }
+        p{
+            font-size: 15px;
+            margin-top: 10px;
+            padding: 10px;
+        }
+        a{
+            text-decoration: none;
+            color: rgb(118, 182, 207);
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+        .img{
+            width: 300px;
+            height: 250px;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            background-size: cover;
+        }
+        .img1{
+            background-image: url(../image/초밥.jpeg);
+        }
+        .img2{
+            background-image: url(../image/치킨.jpeg);
+        }
+        .img3{
+            background-image: url(../image/소바.jpeg);
+        }
+        .img4{
+            background-image: url(../image/라멘.jpeg);
+        }
+        .img5{
+            background-image: url(../image/감자튀김.jpeg);
+        }
+        img{
+            width: 50px;
+            height: 50px;
+            position: fixed;
+            border-radius: 10px;
+            left: 90%;
+            top: 85%;
+            animation-name: baemin;
+            animation-duration: 0.01s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes baemin {
+            from{left: 120%;}
+            /* 50%{left: 00%;} */
+            to{left: -20%;}
+        }
+    </style>
+</head>
+<body>
+    <h1>배달의 민족</h1>
+    <h2>당신의 음식이 식지 않도록</h2>
+    <div class="box box1"><div class="img img1"></div>
+    <div class="word">
+         <strong>맛있는 초밥</strong>
+    <p>주머니가 가벼운 당신의 마음까지 생각한 착한 가격</p> 
+<p><del>22000원</del> 18000원</p>
+<a href="">바로결제</a>
+</div>
+</div>
+    <div class="box box2"><div class="img img2"></div>
+    <div class="word">
+        <strong>맛있는 치킨</strong>
+        <p>주머니가 가벼운 당신의 마음까지 생각한 착한 가격</p> 
+<p><del>15000원</del>  9000원</p>
+<a href="">바로결제</a>
+</div>
+</div>
+    <div class="box box3"><div class="img img3"></div>
+    <div class="word">
+        <strong>별로였던 소바</strong>
+        <p>주머니가 가벼운 당신의 마음까지 생각한 착한 가격</p> 
+        <p><del>13000원</del> 11500원</p>
+<a href="">바로결제</a>
+</div>
+</div>
+    <div class="box box4"><div class="img img4"></div>
+    <div class="word">
+        <strong>애매했던 라멘</strong>
+        <p>주머니가 가벼운 당신의 마음까지 생각한 착한 가격</p> 
+        <p><del>15000원</del> 10000원</p>
+<a href="">바로결제</a>
+</div>
+</div>
+    <div class="box box5"><div class="img img5"></div>
+    <div class="word">
+        <strong>맛있는 감자튀김</strong>
+        <p>주머니가 가벼운 당신의 마음까지 생각한 착한 가격</p> 
+        <p><del>10000원</del> 8000원</p>
+<a href="">바로결제</a>
+</div>
+</div>
+<img src="../image/배민.jpg" >
+</body>
+</html>

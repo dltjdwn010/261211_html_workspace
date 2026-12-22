@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(148, 180, 207);
+
+        }
+
+        .login{
+            width: 300px;
+            height: 200px;
+            background-color: rgb(121, 35, 35);
+            text-align: center;
+            border-radius: 10px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            
+        }
+        .p-box{
+            margin-top: 5px;
+        }
+        input{
+            width: 250px;
+            margin-top: 8px;
+            height: 25px;
+            border: 1px solid rgb(255, 255, 255);
+            border-radius: 5px;
+            font-size: 12px;
+            outline: none;
+            padding-left: 6px;
+        }
+        button{
+            width: 258px;
+            height: 30px;
+            margin-top: 8px;
+            border: 1px solid rgb(255, 255, 255);
+            border-radius: 3px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .f-box{
+            position: relative;
+            top: 50px;
+        }
+        a{
+            
+            text-decoration: none;
+            font-size: 10px;
+            color: white;
+            
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+        
+    </style>
+</head>
+<body>
+    <form action="">
+        
+        <div class="login">
+            <div class="p-box">
+            <input type="text" name="id" id="id" placeholder="아이디" >
+            <input type="password" name="pw" id="pw" placeholder="비밀번호">
+            <button>로그인</button></div>
+            <div class="f-box">
+        <a href="">비밀번호를 잊어버리셨나요?</a></div>
+    </div>
+    </form>
+</body>
+</html>
