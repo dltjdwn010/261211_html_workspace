@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <legend>할인가격 구하기</legend>
+        가격: <input type="text" id="price">원 <br>
+        할인율 :  <input type="text" id="dc"> % <br>
+        <button id="btn" onclick="saleEvent()">할인가격 계산</button>
+    </fieldset>
+    <!-- 가격과 할인율에 따른 지불금액 구하기 -->
+     <!-- 가격 / 할인율 / 할인금액/ 지불금액 -->
+      <h1 id="printResult"></h1>
+      <script>
+        function saleEvent(){
+            const price = Number(document.getElementById('price').value);
+            const dc = Number(document.getElementById('dc').value)/100;
+
+            document.getElementById('printResult').innerHTML = `
+            가격 : ${price}원 / 할인율 : ${dc*100}% <br> 할인금액 ${(price-(price-(price*dc))).toFixed(2)}원 <br> 지불금액 ${(price-(price*dc)).toFixed(2)}원
+            `;
+            document.getElementById('price').value = null;
+            document.getElementById('dc').value = null;
+            document.getElementById('price').focus();
+        }
+      </script>
+</body>
+</html>

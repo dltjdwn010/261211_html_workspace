@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>날짜관련함수</h1>
+    <!-- 
+        new Date() => 오늘날짜 리턴
+        getFullYear() => 연도만 리턴
+        getMonth() => 월만 리턴 0~+1
+        getDate() => 일 리턴 1~31
+        getDay => 요일 0~6
+        getHout() /getMinute()/ getSecond() :  시분초 추출
+    -->
+
+    <script>
+        let today = new Date();
+        console.log(today);
+        console.log(today.getFullYear());
+        console.log(today.getMonth()+1);
+        console.log(today.getDate());
+        console.log(today.getDay());
+        console.log(today.getHours());
+        console.log(today.getMinutes());
+        console.log(today.getSeconds());
+        console.log(today.toDateString());
+        console.log(today.toLocaleDateString());
+        console.log(today.toLocaleString());
+        console.log(today.toString());
+        console.log(today);
+    </script>
+</body>
+</html>

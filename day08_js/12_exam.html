@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- 
+        이름, 국어, 영어, 수학 점수를 입력받아 계산 버튼을클릭하면
+        합계, 평균, 평균이 80 이상이면 합격 / 아니면 불합격
+        국어, 영어, 수학이 문자거나, 비었거나, 0~100 사이가 아니면 
+        alert창을 띄워 안내
+    -->
+
+    <input type="text" name="name" id="name" placeholder="이름"> <br>
+    국어 : <input type="text" name="kor" id="kor"> <br>
+    영어 : <input type="text" name="eng" id="eng"> <br>
+    수학 : <input type="text" name="math" id="math"> <br>
+    <button onclick="sumEvent()">계산</button>
+    <ul id="printResult">
+    </ul>
+    <script>
+
+        function sumEvent() {
+            const name = document.getElementById('name');
+            const kor = Number(document.getElementById('kor').value);
+            console.log(typeof kor);
+            console.log(kor);
+
+            const eng = Number(document.getElementById('eng').value);
+            const math = Number(document.getElementById('math').value);
+
+            if (kor > 100 || kor < 0 || kor == '' || kor.toString() == 'NaN') {
+                alert('국어 에러');
+                document.getElementById('kor').focus();
+            } else if (eng > 100 || eng < 0 || eng == '' || eng.toString() == 'NaN') {
+                alert('영어 에러');
+                document.getElementById('eng').focus();
+            } else if (math > 100 || math < 0 || math == '' || math.toString() == 'NaN') {
+                alert('수학 에러');
+                document.getElementById('math').focus();
+            } else {
+                let sum = kor + eng + math;
+                let avg = (sum / 3).toFixed(2);
+                let pass = '';
+                if(avg>=80){
+                    pass='합격';
+                }else {
+                    pass='불합격';
+                }
+                document.getElementById('printResult').innerHTML = `
+                <li>이름 : ${name.value}</li>
+                <li>국어 : ${kor}</li>
+                <li>영어 : ${eng}</li>
+                <li>수학 : ${math}</li>
+                <li>총합 : ${sum}</li>
+                <li>평균 : ${avg}</li> 
+                <li>합격 여부 ㅣ ${pass}</li><br>
+                <a href="">리셋</a>
+                `;
+            }
+
+        }
+    </script>
+</body>
+
+</html>
