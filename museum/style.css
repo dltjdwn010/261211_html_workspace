@@ -1,0 +1,648 @@
+
+header{
+    /* 메뉴 스티키 값 설정 */
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 100;
+    
+}
+header .top, .menu{
+    border-bottom: 1px solid gray;
+    padding: 10px 0;
+}
+header .top a, .menu a{
+    color: gray;
+    font-weight: 500;
+    letter-spacing: -2px;
+}
+header .top a{
+    font-size: 13px;
+    text-decoration: none;
+    
+}
+header .inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+header .inner .top-left>ul, .top-right>ul{
+    display: flex;
+    list-style: none;
+}
+header .inner .top-left>ul>li, .top-right>ul>li{
+    margin: 0 13px;
+    
+}
+header .inner .top-right li{
+    font-size: 13px;
+    color: gray;
+}
+header .inner .top-right svg{
+    width: 15px;
+    position: relative;
+    top: -4px;
+    left: -15px;
+}
+header .inner .top-right svg>path{
+    stroke: gray;
+}
+header .menu .menu-left{
+    display: flex;
+    align-items: center;
+}
+header .menu .menu-left img{
+    margin-right: 70px;
+}
+header .menu .menu-left ul{
+    display: flex;
+    list-style: none;
+}
+header .menu .menu-left ul>li{
+    margin: 0 35px;
+}
+header .menu .menu-left ul>li>a{
+    font-size: 17px;
+    color: black;
+    text-decoration: none;
+}
+
+header .menu .menu-right{
+    width: 90px;
+    height: 35px;
+    border: 1px solid rgb(0, 74, 0);
+    border-radius: 50px;
+    align-content: center;
+}
+header .menu .menu-right>a{
+    font-size: 13px;
+    letter-spacing: -1px;
+    color: rgb(0, 74, 0);
+    font-weight: 600;
+}
+#g{
+    color: rgb(0, 74, 0);
+}
+.after::after{
+    content: "";
+    display: inline-block;
+    width: 1px;
+    height: 13px;
+    background-color: rgb(187, 187, 187);
+    position: relative;
+    top: 2px;
+    left: 13px;
+}
+
+main .slide{
+    width: 100%;
+    height: 826px;
+    background-image: url(../image/민속박물관_이미지/메인1_max.jpeg);
+    background-position: center;
+    background-size: cover;
+}
+main .slide .arrow-box{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    position: relative;
+    top: 250px;
+}
+main .slide .arrow-box .arrow{
+    width: 68px;
+    height: 68px;
+    background-color: rgba(255, 255, 255, 0.309);
+    text-align: center;
+    align-content: center;
+}
+main .slide .arrow-box .arrow>svg>path{
+    /* 화살표 색 => 흰색 */
+    stroke: white;
+}
+main .slide .arrow-box .arrow1{
+    position: relative;
+    left: 100px;
+}
+main .slide .arrow-box .arrow2{
+    position: relative;
+    right: 100px;
+}
+main .slide .slide-main1{
+    color: white;
+    font-size: 50px;
+    text-align: left;
+    padding: 60px 0 0 0;
+    width: 1328px;
+    position: relative;
+    left: 14%;
+}
+main .slide .slide-main1>h1{
+    margin: 15px 0;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+main .slide .slide-sub{
+    color: white;
+    font-weight: 700;
+    padding: 60px 0;
+    text-align: left;
+    width: 1328px;
+    position: relative;
+    left: 14%;
+}
+main .slide .slide-sub>h3{
+    font-size: 30px;
+    margin-bottom: 15px;
+    letter-spacing: -1px;
+}
+
+/* left : 1060*80  right : 268*80 */
+main .slide-time{
+    display: flex;
+    width: 1328px;
+    position: relative;
+    left: 14%;
+    bottom: 20px;
+}
+main .time-left{
+    width: 1060px;
+    height: 80px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main .time-left1{
+    display: flex;
+    margin-right: 30px;
+}
+main .time-left1>svg{
+    margin: 0 10px;
+}
+main .time-left1>div{
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding-top: 5px;
+}
+main .time-left ul{
+    display: flex;
+    justify-content: center;
+}
+main .time-left ul>li{
+    margin: 0 30px;
+    font-size: 1.2rem;
+}
+main .time-left ul>li>span{
+    margin-right: 20px;
+}
+main .time-left ul>li>strong{
+    font-weight: 700;
+}
+
+main .time-right{
+    width: 268px;
+    height: 80px;
+    background-color: #00523c;
+    text-align: center;
+    align-content: center;
+}
+main .time-right svg{
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+    
+}
+main .time-right svg>path{
+    stroke: white;
+}
+main .time-right span{
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: -1px;
+    position: relative;
+    top: -6px;
+}
+.con1 .inner{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* spcial 336*645 */
+.con1 {
+    width: 1328px;
+    position: relative;
+    left: 14%;
+    margin-top: 25px;
+}
+.con1 .con1-left{
+    width: 336px;
+    margin-right: 50px;
+}
+.con1 .con1-right{
+    width: calc(100% - 386px);
+}
+.con1 .top{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid black;
+    padding-bottom: 30px;
+    margin-bottom: 40px;
+}
+.con1 .top-left{
+    font-size: 35px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+.con1 .top-right img{
+    /* + */
+    width: 32px;
+    height: 32px;
+}
+.con1 .special-img img{
+    /* img size 336*476 */
+    width: 336px;
+    height: 476px;
+}
+/* general 320*200 */
+.con1 .general-img img{
+    width: 320px;
+    height: 200px;
+    margin-right: 30px;
+}
+.con1 .general-img .img{
+    display: flex;
+    align-items: center;
+    margin: 30px 0;
+    border-bottom: 2px solid gray;
+    padding-bottom: 30px;
+}
+
+/* discription */
+.con1 .discription strong{
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+.con1 .discription>p:nth-of-type(1){
+    font-size: 18px;
+    font-weight: 500;
+    margin: 15px 0 20px 0;
+    letter-spacing: -1px;
+}
+.con1 .discription>p:nth-of-type(2){
+    font-size: 17px;
+    color: gray;
+    margin: 15px 0 25px 0;
+    letter-spacing: -1px;
+    /* 한 줄의 높이 */
+    line-height: 1.5;
+}
+.con1 .discription>div{
+    letter-spacing: -1px;
+    font-size: 1rem;
+}
+.con1 .discription>div>svg{
+    position: relative;
+    left: 5px;
+    top: 3px;
+}
+.con2{
+    background-image: url(../image/민속박물관_이미지/);
+    background-position: center;
+    background-size: cover;
+    width: 1328px;
+    position: relative;
+    left: 14%;
+}
+.con2 .title{
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+}
+.con2 .sub-title{
+    font-size: 1.5rem;
+    text-align: center;
+    margin: 50px 0 80px 0;
+    letter-spacing: -2px;
+}
+.con2 .sub-title>b{
+    font-weight: 600;
+}
+.con2 .sub-title>span:nth-of-type(1){
+    color: #627728;
+    padding: 0 5px;
+}
+.con2 .sub-title>span:nth-of-type(2){
+    color: rgb(82, 127, 167);
+}
+.con2 .story{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0 50px 0;
+    
+}
+.con2 .story .story-img{
+    margin-bottom: 20px;
+}
+.con2 .story .story-img>img{
+    width: 318px;
+    height: 400px;
+}
+.con2 .story .story-box .story-age{
+    width: 50px;
+    height: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    padding-top: 5px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+.con2 .story .story-box .u{
+background-color: bisque;
+}
+
+.con2 .story .story-box .c{
+background-color: skyblue;
+}
+.con2 .story .story-box .story-title{
+    font-size: 20px;
+    font-weight: 700px;
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+.con2 .story .story-box .story-days{
+    font-size: 18px;
+    letter-spacing: -2px;
+    color: gray;
+}
+.con2 .show{
+    width: 174px;
+    height: 48px;
+    border: 1px solid black;
+    text-align: center;
+    align-content: center;
+    margin: 100px  auto 0;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.con3{
+    background-color: rgb(243, 243, 237);
+    text-align: center;
+    height: 1013px;
+}
+
+.con3 .escape-title{
+    width: 1328px;
+    position: relative;
+    left: 14%;
+    margin-top: 20px;
+    padding-top: 20px;
+    font-size: 1.3rem;
+    text-align: center;
+    margin: 50px 0 80px 0;
+    letter-spacing: -2ox;
+    
+}
+.con3 .escape-box{
+    width: 1072px;
+    height: 456px;
+    display: flex;
+    background-color: white;
+    text-align: center;
+    align-content: center;
+    margin-left: 22.5%;
+}
+.con3 .escape-box .escape-left{
+    float: left;
+    text-align: center;
+    align-content: center;
+    width: 429px;
+    height: 456px;
+    background-color: darkgreen;
+    box-sizing: border-box;
+}
+.con3 .escape-box .escape-left>img{
+    width: 240px;
+    height: 336px;
+
+}
+.con3 .escape-box .escape-right{
+    float: right;
+    box-sizing: border-box;
+    width: calc(100%-400px);
+    padding: 50px;
+    
+}
+.con3  .arrow-box{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    position: relative;
+    top: 250px;
+}
+.con3 .arrow-box .arrow{
+    width: 68px;
+    height: 68px;
+    background-color: rgba(255, 255, 255, 0.309);
+    text-align: center;
+    align-content: center;
+}
+.con3 .arrow-box .arrow>svg>path{
+    /* 화살표 색 => 흰색 */
+    stroke: white;
+}
+.con3 .arrow-box .arrow1{
+    position: relative;
+    left: 100px;
+}
+.con3 .arrow-box .arrow2{
+    position: relative;
+    right: 100px;
+}
+.con3 .show{
+    width: 174px;
+    height: 48px;
+    border: 1px solid black;
+    text-align: center;
+    align-content: center;
+    margin: 100px  auto 0;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+.con3 .level{
+    float: left;
+    text-align: center;
+}
+.con3 .playing-time {
+    float: right;
+    text-align: center;
+}
+.con3 .show2{
+    width: 174px;
+    height: 48px;
+    border: 1px solid black;
+    text-align: center;
+    align-content: center;
+    margin: 100px 0 auto 0;
+    font-size: 1rem;
+    font-weight: 700;
+    background-color: brown;
+}
+.con4{
+    margin-top: 120px;
+    width: 1328px;
+    height: 280px;
+    position: relative;
+    left: 14%;
+}
+.con4 .come-box .box-left{
+    background-image: url(../image/민속박물관_이미지/전통혼례장.jpeg);
+    width: 630px;
+    height: 280px;
+    float: left;
+    background-position: center;
+    background-size: cover;
+    color: white;
+    padding-left: 26px;
+   
+}
+.con4 .come-box .box-right{
+    background-image: url(../image/민속박물관_이미지/민속기념품점.jpeg);
+    width: 630px;
+    height: 280px;
+    float: right;
+    background-position: center;
+    background-size: cover;
+    color: white;
+    padding-left: 26px;
+}
+
+.con4 .come-box .box-left .come-text>h3{
+    margin-top: 150px;
+    font-size: 2rem;
+}
+.con4 .come-box .box-left .come-text>p{
+    font-size: 1.2rem;
+}
+.con4 .come-box .box-right .come-text>h3{
+    margin-top: 150px;
+    font-size: 2rem;
+}
+.con4 .come-box .box-right .come-text>p{
+    font-size: 1.2rem;
+}
+
+.con5 {
+    margin-top: 100px;
+    align-content: center;
+    display: flex;
+}
+
+.con5 .info {
+    background-color: lightgreen;
+    width: 50%;
+}
+.con5 .come-in {
+    background-color: darkgreen;
+    width: 50%;
+}
+.con5 .info .info-text{
+    /* float: left; */
+    position: relative;
+    width: 75%;
+    left: 25%;
+    height: 65px;
+    padding-top: 35px;
+    display: flex;
+}
+.con5 .come-in .come-in-text{
+    width: 75%;
+    /* float: right; */
+    position: relative;
+    left: 25%;
+    height: 65px;
+    padding-top: 35px;
+}
+.con5 .come-in .come-in-text>span{
+    font-size: 25px;
+    color: white;
+    
+}
+.con5 .info .info-text>span{
+    font-size: 25px;
+    color: white;
+}
+.con5 .info .info-text>svg{
+    font-size: 25px;
+    color: white;
+}
+.con5 .come-in .come-in-text>svg{
+    font-size: 25px;
+    color: white;
+
+}
+.con5 .come-in .come-in-text .arrow{
+    float: right;
+    position: relative;
+    right: 30%;
+    padding-top: 8px;
+}
+.con5 .info .info-text .arrow{
+    float: left;
+    position: relative;
+    left: 40%;
+    padding-top: 8px;
+}
+footer{
+    width: 1328px;
+position: relative;
+bottom: 0;
+left: 14%;
+}
+#b{
+    color: blue;
+}
+footer .footer-left{
+    float: left;
+}
+footer .footer-right>ul{
+    float: right;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    list-style: none;
+    font-weight: 700;
+    font-size: 15px;
+}
+footer .footer-right>ul>li{
+    margin-right: 10px;
+  
+}
+footer .footer-right>ul>li a{
+    text-decoration: none;
+    color: black;
+}
+footer .right-bt .Family-Site{
+    border: 1px solid white;
+    width: 168px;
+    height: 38px;
+    float: right;
+    display: flex;
+    justify-content: end;
+    background-color: lightgray;
+    border-radius: 30px;
+}
+footer .right-bt  .icon{
+    display: flex;
+    justify-content: end;
+    float: right;
+    margin-right: 20px;
+}

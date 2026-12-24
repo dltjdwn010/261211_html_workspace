@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>
+        object(객체) : 식별할 수 있는 것을 상세 특징으로 표현하려고한 형식
+    </h1>
+    <!-- 
+        - {key : value, key:value}
+        - const로 선언하는 것이 일반적 : 객체의 지속성을 확보하기 위해서
+        - key값은 같은 객체 내에서 중복 불가능(고유키)
+        - value는 중복가능
+        - key 는 string
+        - value는 값으로 사용할 수 있는 데이터 다입의 제한이 없음.
+        - value로 function을 정의하면 그 함수는 (익명함수 처럼 정의) 메서드라고 부름
+          익명함수는 key 함수명이 됨
+    -->
+    <script>
+        const car={
+            name : 'car',
+            color : "red",
+            year : '2025'
+            
+        };
+        console.log(car);
+        // car=1; // 불가능 (선언한 객체를 지킬수 있음. 지속성 확보)
+        console.log(car.name); // 객체의 key 멤버변수처럼 사용가능 getter
+        console.log(car.color);
+        car.color = 'black'; // value 값 변경 setter 느낌
+        car.door=4; // 변수 추가
+        console.log(car.color);
+        console.log(car.door);
+
+        const me ={
+            firstName : 'lee',
+            lastName : 'sj',
+            age : 20,
+            address : 'incheon',
+            'hobby' : 'golf',
+            avail:{
+                year:2025,
+                title : 'javascript',
+                ver:'ES6',
+                project : "javascript project",
+                intro : function(){
+                    console.log("객체 내부에서 선언한 함수");
+                    // 객체 내 key를 인지하려면 그냥은 안됨.
+                    // console.log(firstName,lastName);
+                    console.log(me.firstName,me.lastName);
+                    return `${this.title} : ${this.ver}`;
+                }
+            },
+            year:2026,
+        };
+        console.log(me);
+        console.log(me.firstName);
+        console.log(me.lastName);
+        console.log(me.avail);
+        console.log(me.avail.project);
+        console.log(me.avail.title);
+        // 함수
+        console.log(me.avail.intro); // 함수 지목 => 콘솔 출력
+        console.log(); // 함수 실행 
+        me.avail.intro();
+        // KeyName 이 변수로 존재할 경우 => 객체명 [key 변수명]
+        let keyName = 'year';
+        console.log(me[keyName]);
+        console.log(me['avail'][keyName]);
+        console.log(me['avail']['intro']());
+        console.log(me['avail'].title);
+        console.log(me.avail['title']);
+
+        console.log('------------------------');
+        // 좋아하는 가수의 정보를 담은 객체를 생성 => 출력
+        // name, age, playlist {,,} jukebox(playlist를 출력하는 콘솔출력함수)
+        const singer={
+            name : 'asdf',
+            age : 20,
+            playList : {list1:"music1",list2:"music2",list3:"music3"},
+            jukebox : function(){
+                console.log(singer.playList);
+                return this.playList;
+            }
+            
+        }
+        console.log(singer);
+        console.log(singer.jukebox());
+        singer.jukebox();
+        
+    </script>
+</body>
+</html>

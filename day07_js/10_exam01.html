@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    @keyframes colo {
+        from {
+            color: blue;
+        }
+
+        50% {
+            color: rgb(136, 146, 175);
+        }
+
+
+        to {
+            color: blue;
+        }
+    }
+</style>
+
+<body>
+    <!-- 
+        버튼을 2개 생성해서 버튼을 클릭할 때 마다 h1 태그에 글자를 출력
+        1번 버튼 클릭 => 파란 글자/ 2번 버튼 클릭 => 빨간 글자
+    -->
+    <button onclick="eventFunction(1)">1번 버튼</button>
+    <button onclick="eventFunction(2)">2번 버튼</button>
+    <button onclick="eventFunction(3)">3번 버튼</button>
+    <h1 id="printResult"></h1>
+    <script>
+        const printResult = document.getElementById('printResult');
+        console.log(printResult);
+
+        function eventFunction(p1) {
+            if (p1 == 1) {
+                printResult.innerHTML = `<span style="color : blue">${p1}번버튼 클릭</span>`;
+
+            }else if (p1 == 2) {
+                printResult.innerHTML = `<span style="color : red">${p1}번버튼 클릭</span>`;
+            } else {
+
+                printResult.innerHTML = `<span 
+              style="color : blue;             
+              animation-name: colo;
+            animation-duration: 1s;
+            animation-iteration-count: infinite;">
+            ${p1}번버튼 클릭</span>`;
+
+            }
+
+        }
+    </script>
+</body>
+
+</html>
